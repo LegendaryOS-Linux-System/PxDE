@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=PxDE
+Description=Pixel-art login screen for LegendaryOS
+Author=LegendaryOS Team
+Type=sddm-theme
+Version=1.0
+Website=https://github.com/LegendaryOS
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=PxDE
+Theme-API=2.0
