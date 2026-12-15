@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "Plasma/Theme",
+  "KPlugin": {
+    "Id": "PxDE",
+    "Name": "PxDE",
+    "Description": "Pixel-art Plasma theme for LegendaryOS",
+    "Authors": [
+      {
+        "Name": "LegendaryOS Team"
+      }
+    ],
+    "License": "MPL-2.0",
+    "Version": "1.0",
+    "Website": "https://github.com/LegendaryOS"
+  }
+}
