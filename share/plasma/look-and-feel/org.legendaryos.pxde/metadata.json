@@ -1,0 +1,11 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Id": "org.legendaryos.pxde",
+    "Name": "PxDE",
+    "Description": "LegendaryOS PxDE - pixel-art KDE Plasma experience",
+    "Authors": [{ "Name": "LegendaryOS Team" }],
+    "License": "MPL-2.0",
+    "Version": "1.0"
+  }
+}
