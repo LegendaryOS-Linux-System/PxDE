@@ -1,0 +1,8 @@
+{
+  "KPlugin": {
+    "Id": "PxDE",
+    "Name": "PxDE",
+    "Description": "Pixel-art window decoration",
+    "License": "MPL-2.0"
+  }
+}
