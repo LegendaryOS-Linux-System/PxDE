@@ -1,0 +1,12 @@
+{
+  "KPackageStructure": "KWin/WindowSwitcher",
+  "KPlugin": {
+    "Id": "pxde",
+    "Name": "Pixel Desktop Environment",
+    "Description": "Pixel-art window switcher with live thumbnails",
+    "Authors": [{ "Name": "LegendaryOS Team" }],
+    "License": "MPL-2.0",
+    "Version": "1.0"
+  },
+  "X-Plasma-API": "declarativescript"
+}
