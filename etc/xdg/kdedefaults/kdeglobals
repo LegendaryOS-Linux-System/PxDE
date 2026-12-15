@@ -1,0 +1,19 @@
+[General]
+ColorScheme=PxDE
+font=Pixelify Sans,10,-1,5,50,0,0,0,0,0
+menuFont=Pixelify Sans,10,-1,5,50,0,0,0,0,0
+toolBarFont=Pixelify Sans,9,-1,5,50,0,0,0,0,0
+smallestReadableFont=Pixelify Sans,8,-1,5,50,0,0,0,0,0
+fixed=Press Start 2P,8,-1,5,50,0,0,0,0,0
+
+[WM]
+activeFont=Silkscreen,9,-1,5,75,0,0,0,0,0
+
+[Icons]
+Theme=breeze-dark
+
+[KDE]
+LookAndFeelPackage=org.legendaryos.pxde
+widgetStyle=Breeze
+AnimationDurationFactor=0.6
+
